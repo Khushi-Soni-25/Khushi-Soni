@@ -146,7 +146,7 @@
     var io = new IntersectionObserver(function (en) { en.forEach(function (x) { if (x.isIntersecting) { x.target.classList.add("in"); io.unobserve(x.target); } }); }, { threshold: 0.12 });
     els.forEach(function (e) { io.observe(e); });
     if (isHome) {
-      var ids = ["about", "skills", "experience", "work", "education", "awards", "contact"];
+      var ids = ["about", "skills", "experience", "work", "education", "awards","hackathons" "contact"];
       window.addEventListener("scroll", function () {
         var y = window.scrollY + 140, cur = null;
         ids.forEach(function (id) { var s = document.getElementById(id); if (s && s.offsetTop <= y) cur = id; });
@@ -157,7 +157,9 @@
   }
 
   buildNav();
-  if (isHome) home(); else if (page === "case") caseStudy(); else volunteer();
+
+  if (isHome) { home(); hkDialog(); } else if (page === "case") caseStudy(); else volunteer();
+
   footer();
   effects();
 })();
