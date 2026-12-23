@@ -80,7 +80,9 @@
       }).join("") + "</div></section>";
     h += '<section id="education"><div class="wrap"><div class="eyebrow rv">Education</div><h2 class="rv">Where I studied</h2>' + stack(S.education) + "</div></section>";
     h += '<section id="awards"><div class="wrap"><div class="eyebrow rv">Awards &amp; activities</div><h2 class="rv">Recognition</h2>' + stack(S.awards) + "</div></section>";
-    h += '<section id="certifications"><div class="wrap"><div class="eyebrow rv">Certifications</div><h2 class="rv">Courses &amp; certificates</h2>' + stack(S.certifications) + "</div></section>";
+       h += hackathons();
+
+ h += '<section id="certifications"><div class="wrap"><div class="eyebrow rv">Certifications</div><h2 class="rv">Courses &amp; certificates</h2>' + stack(S.certifications) + "</div></section>";
     var social = linkIf(S.github, "GitHub") + linkIf(S.linkedin, "LinkedIn") + '<a class="btn" href="' + S.resume + '" download>Resume ↓</a>';
     h += '<section id="contact" class="contact"><div class="wrap"><div class="eyebrow rv">Contact</div><h2 class="rv">Let\'s build <i>something.</i></h2><p class="rv">Open to internships and interesting problems in AI/ML. Email is the fastest way to reach me.</p><a class="mail rv" href="mailto:' + S.email + '">' + S.email + '</a><div class="row rv">' + social + "</div></div></section>";
     $("#app").innerHTML = h;
