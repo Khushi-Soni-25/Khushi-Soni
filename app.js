@@ -53,6 +53,41 @@
     }).join("") + "</div>";
   }
 
+  /* ---------- hackathons ---------- */
+  function hackathons() {
+    var list = S.hackathons || [];
+    if (!list.length) return "";
+    return '<section id="hackathons" aria-labelledby="hk-title"><div class="wrap"><div class="eyebrow rv">Participation</div><h2 class="rv" id="hk-title">Hackathons &amp; Innovation</h2>' +
+      '<p class="section-lead rv">Exploring ideas, collaborating with innovators, and participating in technology-driven challenges.</p><div class="hk-grid">' +
+      list.map(function (e, i) {
+        return '<article class="hk rv"><button type="button" class="hk-prev" data-i="' + i + '" aria-label="Open larger preview of ' + esc(e.title) + ' certificate">' + imgTag(e.img, e.title + " certificate of participation") + "</button>" +
+          '<div class="hk-body"><span class="badge">Certificate of Participation</span><h3>' + esc(e.title) + "</h3><dl>" +
+          e.details.filter(function (d) { return d[0] !== "Recognition"; }).map(function (d) { return "<div><dt>" + esc(d[0]) + "</dt><dd>" + esc(d[1]) + "</dd></div>"; }).join("") +
+          '</dl><button type="button" class="btn hk-view" data-i="' + i + '">View Certificate</button></div></article>';
+      }).join("") + "</div></div></section>";
+  }
+  function hkDialog() {
+    var list = S.hackathons || [];
+    if (!list.length || !document.getElementById("hackathons")) return;
+    var d = document.createElement("dialog");
+    d.className = "hk-dialog";
+    d.setAttribute("aria-label", "Certificate preview");
+    d.innerHTML = '<div class="hk-dhead"><strong id="hkCap"></strong><div><a class="btn" id="hkOpen" target="_blank" rel="noopener">Open in new tab ↗</a> <button type="button" class="btn" id="hkClose">Close ✕</button></div></div><img id="hkImg" alt="">';
+    document.body.appendChild(d);
+    var last = null;
+    function open(i, trigger) {
+      var e = list[i]; last = trigger;
+      $("#hkCap").textContent = e.title + " — Certificate of Participation";
+      $("#hkImg").src = e.img; $("#hkImg").alt = e.title + " certificate of participation";
+      $("#hkOpen").href = e.img;
+      d.showModal();
+    }
+    $$(".hk-prev, .hk-view").forEach(function (b) { b.onclick = function () { open(+b.dataset.i, b); }; });
+    $("#hkClose").onclick = function () { d.close(); };
+    d.addEventListener("click", function (ev) { if (ev.target === d) d.close(); });
+    d.addEventListener("close", function () { if (last) last.focus(); });
+  }
+
   /* ---------- home ---------- */
   function home() {
     var photo = S.photo ? '<img src="' + esc(S.photo) + '" alt="' + esc(S.name) + '" onerror="this.outerHTML=\'<div class=ini>' + esc(S.initials) + '</div>\'">' : '<div class="ini">' + esc(S.initials) + "</div>";
