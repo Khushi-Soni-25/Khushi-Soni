@@ -20,7 +20,7 @@
   }
 
   /* ---------- nav ---------- */
-  var LINKS = [["about", "About"], ["skills", "Skills"], ["experience", "Experience"], ["work", "Work"], ["education", "Education"], ["awards", "Awards"], ["volunteer", "Volunteering"], ["contact", "Contact"]];
+    var LINKS = [["about", "About"], ["skills", "Skills"], ["experience", "Experience"], ["work", "Work"], ["education", "Education"], ["awards", "Awards"], ["hackathons", "Hackathons"], ["volunteer", "Volunteering"], ["contact", "Contact"]];
   function href(id) { return id === "volunteer" ? "volunteer.html" : (isHome ? "" : "index.html") + "#" + id; }
   function buildNav() {
     var nav = document.createElement("header");
