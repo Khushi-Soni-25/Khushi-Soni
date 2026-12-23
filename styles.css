@@ -193,3 +193,34 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
   .item.has-img{grid-template-columns:1fr;gap:16px}
   .vol{padding-left:22px}.vol .v::before{left:-31px}
 }
+
+/* Hackathons & Innovation */
+.hk-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;align-items:stretch}
+.hk{display:flex;flex-direction:column;border:1.5px solid var(--line);border-radius:16px;background:var(--surface);overflow:hidden;transition:transform .25s,box-shadow .25s,border-color .25s}
+.hk:hover,.hk:focus-within{transform:translate(-3px,-3px);border-color:var(--ink);box-shadow:6px 6px 0 var(--shadow)}
+.hk-prev{display:block;width:100%;aspect-ratio:4/3;background:var(--bg);border-bottom:1.5px solid var(--line);cursor:zoom-in;overflow:hidden;padding:10px}
+.hk-prev img{width:100%;height:100%;object-fit:contain;transition:transform .3s}
+.hk:hover .hk-prev img{transform:scale(1.03)}
+.hk-prev:focus-visible,.hk-view:focus-visible,.hk-dialog button:focus-visible,.hk-dialog a:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.hk-body{display:flex;flex-direction:column;flex:1;padding:20px 22px 22px}
+.hk-body h3{font-family:"Instrument Serif",serif;font-weight:400;font-size:27px;line-height:1.15;margin:12px 0 14px}
+.hk-body .badge{align-self:flex-start;margin:0;font-size:12px;font-family:"JetBrains Mono",monospace}
+.hk dl{margin:0 0 20px}
+.hk dl div{padding:8px 0;border-top:1px solid var(--line)}
+.hk dt{font-family:"JetBrains Mono",monospace;font-size:11.5px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}
+.hk dd{font-size:15.5px;overflow-wrap:anywhere}
+.hk-view{margin-top:auto;align-self:flex-start}
+.hk-dialog{margin:auto;width:min(1000px,94vw);max-height:92vh;border:1.5px solid var(--ink);border-radius:16px;background:var(--surface);color:var(--ink);padding:16px;box-shadow:8px 8px 0 var(--shadow)}
+.hk-dialog::backdrop{background:rgba(10,10,15,.72)}
+.hk-dhead{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:12px}
+.hk-dhead .btn{padding:7px 14px;font-size:14px}
+.hk-dialog img{display:block;width:100%;max-height:76vh;object-fit:contain;background:var(--bg);border-radius:8px}
+@media (max-width:1000px) and (min-width:621px){
+  .hk-grid{grid-template-columns:repeat(2,1fr)}
+  .hk:last-child:nth-child(odd){grid-column:1/-1;justify-self:center;width:calc(50% - 14px)}
+}
+@media (max-width:620px){.hk-grid{grid-template-columns:1fr}}
+/* nav fit with the extra link */
+.nav .btn,.nav ul a{white-space:nowrap}
+.nav .wrap{gap:12px}
+@media (max-width:1180px) and (min-width:1001px){.nav ul a{padding:6px 7px;font-size:14px}.nav .resume-btn{padding:7px 10px;font-size:13px}}
