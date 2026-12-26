@@ -441,10 +441,23 @@ window.SITE = {
      To add one, copy a { ... }, block and paste it below.
      img and link are optional (delete the line or leave "" to hide). */
   certifications: [
-    { title: "AI Career for Women (AICW)", place: "Microsoft", meta: "Ongoing", link: "" },
-    { title: "Industry-Led Minor/Honors Course in AI/ML", place: "Infosys Springboard · G.T.U.", meta: "Ongoing", link: "" },
-    { title: "Explore Machine Learning using Python", place: "Infosys Springboard", meta: "", link: "" },
-    { title: "Introduction to Generative AI", place: "Google Cloud via Coursera & Simplilearn", meta: "", link: "" }
+    { title: "AI Career for Women (AICW)", place: "Microsoft", meta: "Ongoing", link: "", img: "" },
+    { title: "Industry-Led Minor/Honors Course in AI/ML", place: "Infosys Springboard · G.T.U.", meta: "Ongoing", link: "", img: "assets/certifications/aiml.png" },
+    { title: "Learning Microsoft 365 Copilot for Work", place: "LinkedIn Learning", meta: "", link: "", img: "assets/certifications/linkedin.png" },
+    { title: "Introduction to Generative AI", place: "Google Cloud via Coursera", meta: "", link: "", img: "assets/certifications/intro_gen-ai.png" },
+    { title: "Course on Create Machine Learning Models", place: "Microsoft", meta: "", link: "", img: "assets/certifications/create-ml-models.png" },
+    { title: "Introduction to Large Language Models", place: "IBM Skillsbuild", meta: "", link: "", img: "assets/certifications/llms.jpeg" },
+    { title: "Explore Machine Learning using Python", place: "Infosys Springboard", meta: "", link: "", img: "assets/certifications/ml-python.png" },
+    { title: "Course on Digital Productivity", place: "NIIT Foundation and UNICEF", meta: "", link: "", img: "assets/certifications/image2.png" },
+    { title: "Workshop on Virtual Labs", place: "Virtual Labs", meta: "", link: "", img: "assets/certifications/certificate.png" },
+    { title: "Course on  AI concepts", place: "Microsoft", meta: "", link: "", img: "assets/certifications/image.png" },
+    { title: "Course on Enterprise Data Science", place: "IBM Skillsbuild", meta: "", link: "", img: "assets/certifications/enterprise-ds.jpeg" },
+    { title: "Introduction to NLP", place: "Infosys Springboard", meta: "", link: "", img: "assets/certifications/image1.png" },
+    { title: "Webinar on Ethical Hacking", place: "TOPS Technologies", meta: "", link: "", img: "assets/certifications/ethical-hacking.jpg" },
+    { title: "Course on AI applications and agents on Azure", place: "Microsoft", meta: "", link: "", img: "assets/certifications/ai-applications-and-agents-on-azure.png" },
+    { title: "Workshop on Advance Python", place: "InfoLabz", meta: "", link: "", img: "assets/certifications/infolabz.jpg" },
+    { title: "Webinar on Graphic Design", place: "TOPS Technologies", meta: "", link: "", img: "assets/certifications/graphics.jpg" },
+    
   ],
 
   /* ---- VOLUNTEER EXPERIENCE (shown on volunteer.html) ----

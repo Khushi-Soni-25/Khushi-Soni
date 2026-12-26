@@ -150,7 +150,27 @@
   }).join("") + "</div></section>";
   h += '<section id="education"><div class="wrap"><div class="eyebrow rv">Education</div><h2 class="rv">Where I studied</h2>' + stack(S.education) + "</div></section>";
   h += '<section id="awards"><div class="wrap"><div class="eyebrow rv">Awards &amp; activities</div><h2 class="rv">Recognition</h2>' + stack(S.awards) + "</div></section>";
-  h += '<section id="certifications"><div class="wrap"><div class="eyebrow rv">Certifications</div><h2 class="rv">Courses &amp; certificates</h2>' + stack(S.certifications) + "</div></section>";
+  // h += '<section id="certifications"><div class="wrap"><div class="eyebrow rv">Certifications</div><h2 class="rv">Courses &amp; certificates</h2>' + stack(S.certifications) + "</div></section>";
+
+var certPreview = (S.certifications || []).slice(0, 2).map(function (c) {
+  return {
+    title: c.title,
+    place: c.place,
+    meta: c.meta,
+    note: c.note,
+    link: c.link,
+    img: c.img
+  };
+});
+
+h += '<section id="certifications">' +
+  '<div class="wrap">' +
+  '<div class="eyebrow rv">Certifications</div>' +
+  '<h2 class="rv">Courses &amp; certificates</h2>' +
+  stack(certPreview) +
+  '<a class="more-link rv" href="certifications.html">Show more courses & certificates →</a>' +
+  '</div></section>';
+
   var social = linkIf(S.github, "GitHub") + linkIf(S.linkedin, "LinkedIn") + '<a class="btn" href="' + S.resume + '" download>Resume ↓</a>';
   h += '<section id="contact" class="contact"><div class="wrap"><div class="eyebrow rv">Contact</div><h2 class="rv">Let\'s build <i>something.</i></h2><p class="rv">Open to internships and interesting problems in AI/ML. Email is the fastest way to reach me.</p><a class="mail rv" href="mailto:' + S.email + '">' + S.email + '</a><div class="row rv">' + social + "</div></div></section>";
   $("#app").innerHTML = h;
@@ -260,6 +280,75 @@ function volunteer() {
   $("#app").innerHTML = h;
 }
 
+
+/* ---------- certifications page ---------- */
+
+function certificationsPage() {
+
+  document.title = "Courses & Certificates — " + S.name;
+
+  var courses = S.certifications || [];
+
+  var h =
+    '<div class="wrap cert-page">' +
+
+      '<div class="cert-page-head">' +
+        '<div class="eyebrow">Learning & Development</div>' +
+        '<h1>Courses &amp; Certificates</h1>' +
+        '<p>A collection of courses, certifications and learning achievements.</p>' +
+      '</div>' +
+
+      '<div class="cert-course-grid">' +
+
+        courses.map(function (c) {
+
+          return '<article class="cert-course-card rv">' +
+
+            '<a class="cert-course-image" href="' +
+              (c.img ? esc(c.img) : '#') + '"' +
+              (c.img ? ' target="_blank" rel="noopener"' : '') + '>' +
+
+              (c.img
+                ? imgTag(c.img, c.title + " certificate")
+                : '<div class="cert-image-placeholder">Certificate<br>Image Coming Soon</div>') +
+
+            '</a>' +
+
+            '<div class="cert-course-info">' +
+              '<h3>' + esc(c.title) + '</h3>' +
+              '<p>' + esc(c.place || '') + '</p>' +
+
+              (c.meta
+                ? '<span class="cert-course-meta">' + esc(c.meta) + '</span>'
+                : '') +
+
+              (c.note
+                ? '<p class="cert-course-note">' + esc(c.note) + '</p>'
+                : '') +
+
+              (c.link
+                ? '<a class="link" href="' + esc(c.link) +
+                  '" target="_blank" rel="noopener">View Course ↗</a>'
+                : '') +
+
+            '</div>' +
+
+          '</article>';
+
+        }).join('') +
+
+      '</div>' +
+
+      '<p class="cert-page-back">' +
+        '<a class="more-link" href="index.html#certifications">' +
+          '← Back to homepage' +
+        '</a>' +
+      '</p>' +
+
+    '</div>';
+
+  $("#app").innerHTML = h;
+}
 
 
 /* ---------- hackathon details ---------- */
@@ -384,10 +473,16 @@ function effects() {
 }
 
 buildNav();
+// if (isHome) home();
+// else if (page === "case") caseStudy();
+// else if (page === "hackathon") hackathonDetail();
+// else volunteer();
+
 if (isHome) home();
 else if (page === "case") caseStudy();
 else if (page === "hackathon") hackathonDetail();
-else volunteer();
+else if (page === "certifications") certificationsPage();
+else if (page === "volunteer") volunteer();
 
 // if (isHome) home(); else if (page === "case") caseStudy(); else volunteer();
 footer();

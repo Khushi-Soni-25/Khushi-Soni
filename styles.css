@@ -445,3 +445,100 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
     grid-template-columns: 1fr;
   }
 }
+
+
+/* ---------- CERTIFICATIONS PAGE ---------- */
+
+.cert-page {
+  padding-top: 65px;
+}
+
+.cert-page-head {
+  padding-bottom: 35px;
+  border-bottom: 1px solid var(--line);
+}
+
+.cert-page-head h1 {
+  margin: 12px 0;
+}
+
+.cert-page-head p {
+  color: var(--muted);
+}
+
+.cert-course-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 36px 28px;
+  padding: 40px 0;
+}
+
+.cert-course-card {
+  min-width: 0;
+}
+
+.cert-course-image {
+  display: block;
+  aspect-ratio: 1.4 / 1;
+  overflow: hidden;
+  border: 1.5px solid var(--ink);
+  border-radius: 12px;
+  background: var(--surface);
+  box-shadow: 5px 5px 0 var(--shadow);
+}
+
+.cert-course-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.cert-image-placeholder {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: var(--muted);
+  font-family: "JetBrains Mono", monospace;
+  font-size: 12px;
+}
+
+.cert-course-info {
+  padding-top: 17px;
+}
+
+.cert-course-info h3 {
+  font-size: 20px;
+  margin-bottom: 7px;
+}
+
+.cert-course-info p {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.cert-course-meta {
+  display: inline-block;
+  margin-top: 8px;
+  color: var(--accent);
+  font-family: "JetBrains Mono", monospace;
+  font-size: 11px;
+}
+
+.cert-course-note {
+  margin-top: 10px;
+}
+
+.cert-page-back {
+  padding: 20px 0 65px;
+  border-top: 1px solid var(--line);
+}
+
+@media (max-width: 600px) {
+  .cert-course-grid {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+}
