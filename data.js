@@ -314,6 +314,63 @@ window.SITE = {
 },
   ],
 
+
+  /* ---- HACKATHONS & COMPETITIONS ----
+     Add certificate images inside assets/hackathons/
+     Details can be filled in later. */
+
+  hackathons: [
+    {
+      slug: "hackathon-01",
+      title: "Hackathon 01",
+      year: "Year",
+      organizer: "Organizer name",
+      description: "A short introduction about this hackathon will be added here.",
+      certificate: "assets/hackathons/hackathon-01.jpg",
+      project: "Project name coming soon",
+      problem: "",
+      projectDescription: "",
+      role: "",
+      team: [],
+      stack: [],
+      repo: "",
+      photos: []
+    },
+    {
+      slug: "hackathon-02",
+      title: "Hackathon 02",
+      year: "Year",
+      organizer: "Organizer name",
+      description: "A short introduction about this hackathon will be added here.",
+      certificate: "assets/hackathons/hackathon-02.jpg",
+      project: "Project name coming soon",
+      problem: "",
+      projectDescription: "",
+      role: "",
+      team: [],
+      stack: [],
+      repo: "",
+      photos: []
+    },
+    {
+      slug: "hackathon-03",
+      title: "Hackathon 03",
+      year: "Year",
+      organizer: "Organizer name",
+      description: "A short introduction about this hackathon will be added here.",
+      certificate: "assets/hackathons/hackathon-03.jpg",
+      project: "Project name coming soon",
+      problem: "",
+      projectDescription: "",
+      role: "",
+      team: [],
+      stack: [],
+      repo: "",
+      photos: []
+    }
+  ],
+
+
   /* ---- EDUCATION (plain list, no images) ---- */
   education: [
     { title: "B.E. Information Technology", place: "Ahmedabad Institute of Technology · GTU", meta: "7th semester · SPI 8.09 · CPI 7.32 · Ongoing" },
