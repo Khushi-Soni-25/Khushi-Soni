@@ -133,8 +133,8 @@
 
       S.hackathons.map(function (h) {
         var certificate = h.certificate
-          ? '<img src="' + esc(h.certificate) + '" alt="' + esc(h.title) + ' participation certificate" loading="lazy" onerror="this.parentNode.innerHTML=\'<div class=cert-placeholder>Certificate<br>Coming Soon</div>\'">'
-          : '<div class="cert-placeholder">Certificate<br>Coming Soon</div>';
+          ? '<img src="' + esc(h.certificate) + '" alt="' + esc(h.title) + ' participation certificate" loading="lazy" onerror="this.parentNode.innerHTML=\'<div class=cert-placeholder>Course Ongoing<br>Certificate<br>Coming Soon<br></div>\'">'
+          : '<div class="cert-placeholder">Course Ongoing<br>Certificate<br>Coming Soon<br></div>';
 
         return '<article class="hack-card rv">' +
           '<a class="hack-cert" href="hackathon.html?h=' + esc(h.slug) + '">' +
@@ -310,7 +310,7 @@ function certificationsPage() {
 
               (c.img
                 ? imgTag(c.img, c.title + " certificate")
-                : '<div class="cert-image-placeholder">Certificate<br>Image Coming Soon</div>') +
+                : '<div class="cert-image-placeholder"><br><h1><b>Course Ongoing</b><br>Certificate<br>Coming Soon<br></h1></div>') +
 
             '</a>' +
 
