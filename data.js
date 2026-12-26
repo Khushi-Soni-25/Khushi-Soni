@@ -442,7 +442,7 @@ window.SITE = {
      img and link are optional (delete the line or leave "" to hide). */
   certifications: [
     { title: "AI Career for Women (AICW)", place: "Microsoft", meta: "Ongoing", link: "", img: "" },
-    { title: "Industry-Led Minor/Honors Course in AI/ML", place: "Infosys Springboard · G.T.U.", meta: "Ongoing", link: "", img: "assets/certifications/aiml.png" },
+    { title: "Industry-Led Minor/Honors Course in AI/ML", place: "Infosys Springboard · G.T.U.", meta: "Ongoing", link: "", img: "" },
     { title: "Learning Microsoft 365 Copilot for Work", place: "LinkedIn Learning", meta: "", link: "", img: "assets/certifications/linkedin.png" },
     { title: "Introduction to Generative AI", place: "Google Cloud via Coursera", meta: "", link: "", img: "assets/certifications/intro_gen-ai.png" },
     { title: "Course on Create Machine Learning Models", place: "Microsoft", meta: "", link: "", img: "assets/certifications/create-ml-models.png" },
@@ -457,6 +457,7 @@ window.SITE = {
     { title: "Course on AI applications and agents on Azure", place: "Microsoft", meta: "", link: "", img: "assets/certifications/ai-applications-and-agents-on-azure.png" },
     { title: "Workshop on Advance Python", place: "InfoLabz", meta: "", link: "", img: "assets/certifications/infolabz.jpg" },
     { title: "Webinar on Graphic Design", place: "TOPS Technologies", meta: "", link: "", img: "assets/certifications/graphics.jpg" },
+    { title: "AIML Premiure Certification", place: "Infosys Springboard", meta: "", link: "", img: "assets/certifications/aiml.png" },
     
   ],
 
