@@ -30,7 +30,7 @@ window.SITE = {
   ],
 
   skills: [
-    { group: "Languages", items: [["Python", "python"], ["PHP", "php"], ["JavaScript", "javascript"], ["HTML", "html5"], ["CSS", "css3"]] },
+    { group: "Languages and web technologies", items: [["Python", "python"], ["PHP", "php"], ["JavaScript", "javascript"], ["HTML", "html5"], ["CSS", "css3"]] },
     { group: "AI / ML", items: [["Machine Learning"], ["Prompt Engineering"], ["NLP"], ["Recommendation Systems"], ["RAG"]] },
     { group: "Frameworks", items: [["Flask", "flask"], ["FastAPI", "fastapi"], ["Streamlit", "streamlit"], ["LangChain"]] },
     { group: "Libraries", items: [["Pandas", "pandas"], ["NumPy", "numpy"], ["Scikit-learn", "scikitlearn"], ["Matplotlib", "matplotlib"], ["Seaborn"], ["OpenCV", "opencv"]] },
