@@ -319,15 +319,27 @@ window.SITE = {
      Add certificate images inside assets/hackathons/
      Details can be filled in later. */
 
+  /* ---- HACKATHONS & COMPETITIONS ---- */
+
   hackathons: [
     {
-      slug: "hackathon-01",
-      title: "Hackathon 01",
-      year: "Year",
-      organizer: "Organizer name",
-      description: "A short introduction about this hackathon will be added here.",
-      certificate: "assets/hackathons/hackathon-01.jpg",
-      project: "Project name coming soon",
+      id: "adobe-university-hackathon",
+      slug: "adobe-university-hackathon",
+      title: "Adobe University Hackathon",
+      year: "2026",
+      organizer: "Adobe",
+      description: "Participated in the Adobe University Hackathon hosted on Unstop.",
+      img: "assets/hackathons/adobe-university-hackathon.jpeg",
+      certificate: "assets/hackathons/adobe-university-hackathon.jpeg",
+
+      details: [
+        ["Organizer", "Adobe"],
+        ["Platform", "Unstop"],
+        ["Date", "9 August 2026"],
+        ["Recognition", "Certificate of Participation"]
+      ],
+
+      project: "",
       problem: "",
       projectDescription: "",
       role: "",
@@ -336,14 +348,25 @@ window.SITE = {
       repo: "",
       photos: []
     },
+
     {
-      slug: "hackathon-02",
-      title: "Hackathon 02",
-      year: "Year",
-      organizer: "Organizer name",
-      description: "A short introduction about this hackathon will be added here.",
-      certificate: "assets/hackathons/hackathon-02.jpg",
-      project: "Project name coming soon",
+      id: "gdg-solution-challenge",
+      slug: "gdg-solution-challenge",
+      title: "GDG on Campus Solution Challenge",
+      year: "2025",
+      organizer: "Google Developer Groups on Campus",
+      description: "Participated in the GDG on Campus Solution Challenge powered by Hack2skill.",
+      img: "assets/hackathons/gdg-solution-challenge.jpeg",
+      certificate: "assets/hackathons/gdg-solution-challenge.jpeg",
+
+      details: [
+        ["Presented by", "Google Developer Groups on Campus"],
+        ["Powered by", "Hack2skill"],
+        ["Recognition", "Certificate of Participation"],
+        ["Certificate ID", "2025h2s01GSC-PI4049"]
+      ],
+
+      project: "",
       problem: "",
       projectDescription: "",
       role: "",
@@ -352,14 +375,25 @@ window.SITE = {
       repo: "",
       photos: []
     },
+
     {
-      slug: "hackathon-03",
-      title: "Hackathon 03",
-      year: "Year",
-      organizer: "Organizer name",
-      description: "A short introduction about this hackathon will be added here.",
-      certificate: "assets/hackathons/hackathon-03.jpg",
-      project: "Project name coming soon",
+      id: "smart-india-hackathon",
+      slug: "smart-india-hackathon",
+      title: "Smart India Hackathon",
+      year: "2024",
+      organizer: "Ahmedabad Institute of Technology",
+      description: "Participated in the Smart India Hackathon internal event at Ahmedabad Institute of Technology.",
+      img: "assets/hackathons/sih-internal.jpeg",
+      certificate: "assets/hackathons/sih-internal.jpeg",
+
+      details: [
+        ["Organizer", "Ahmedabad Institute of Technology"],
+        ["Date", "14 September 2024"],
+        ["Location", "Ahmedabad, Gujarat, India"],
+        ["Recognition", "Certificate of Participation"]
+      ],
+
+      project: "",
       problem: "",
       projectDescription: "",
       role: "",
@@ -369,7 +403,6 @@ window.SITE = {
       photos: []
     }
   ],
-
 
   /* ---- EDUCATION (plain list, no images) ---- */
   education: [
@@ -413,23 +446,9 @@ window.SITE = {
     { title: "Explore Machine Learning using Python", place: "Infosys Springboard", meta: "", link: "" },
     { title: "Introduction to Generative AI", place: "Google Cloud via Coursera & Simplilearn", meta: "", link: "" }
   ],
-  hackathons: [
-    {
-      title: "Adobe University Hackathon",
-      details: [["Organizer", "Adobe"], ["Platform", "Unstop"], ["Date", "9 August 2026"], ["Recognition", "Certificate of Participation"]],
-      img: "assets/hackathons/adobe-university-hackathon.jpg"
-    },
-    {
-      title: "GDG on Campus Solution Challenge",
-      details: [["Presented by", "Google Developer Groups on Campus"], ["Powered by", "Hack2skill"], ["Recognition", "Certificate of Participation"], ["Certificate ID", "2025h2s01GSC-PI4049"]],
-      img: "assets/hackathons/gdg-solution-challenge.jpg"
-    },
-    {
-      title: "Smart India Hackathon – Internal",
-      details: [["Organizer", "Ahmedabad Institute of Technology"], ["Date", "14 September 2024"], ["Location", "Ahmedabad, Gujarat, India"], ["Recognition", "Certificate of Participation"]],
-      img: "assets/hackathons/sih-internal.jpg"
-    }
-  ],
+
+
+
 
 
   /* ---- VOLUNTEER EXPERIENCE (shown on volunteer.html) ----

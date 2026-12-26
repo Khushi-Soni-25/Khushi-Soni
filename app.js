@@ -228,6 +228,20 @@ function hackathonDetail() {
     '<h1>' + esc(h.title) + '</h1>' +
     '<p class="tg">' + esc(h.description) + '</p>';
 
+  if (h.details && h.details.length) {
+    content += '<div class="hackathon-meta">';
+
+    content += h.details.map(function (item) {
+      return '<div class="meta-item">' +
+        '<strong>' + esc(item[0]) + '</strong>' +
+        '<span>' + esc(item[1]) + '</span>' +
+        '</div>';
+    }).join("");
+
+    content += '</div>';
+  }
+
+
   if (h.problem) {
     content += '<h2>Problem Statement</h2><p>' +
       esc(h.problem) + '</p>';
@@ -313,6 +327,7 @@ if (isHome) home();
 else if (page === "case") caseStudy();
 else if (page === "hackathon") hackathonDetail();
 else volunteer();
+
 // if (isHome) home(); else if (page === "case") caseStudy(); else volunteer();
 footer();
 effects();

@@ -208,7 +208,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 
 .hack-cert {
   display: block;
-  aspect-ratio: 3 / 4;
+  aspect-ratio: 1.4 / 1;
   overflow: hidden;
   border: 1.5px solid var(--ink);
   border-radius: 14px;
@@ -311,6 +311,39 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 
 @media (max-width: 600px) {
   .hackathon-gallery {
+    grid-template-columns: 1fr;
+  }
+}
+
+.hackathon-meta {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin: 32px 0;
+}
+
+.meta-item {
+  padding: 18px;
+  border: 1px solid var(--ink);
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.meta-item strong {
+  font-family: "JetBrains Mono", monospace;
+  font-size: 11px;
+  color: var(--muted);
+  text-transform: uppercase;
+}
+
+.meta-item span {
+  font-size: 15px;
+}
+
+@media (max-width: 500px) {
+  .hackathon-meta {
     grid-template-columns: 1fr;
   }
 }
