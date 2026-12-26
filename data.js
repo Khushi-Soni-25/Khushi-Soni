@@ -413,6 +413,24 @@ window.SITE = {
     { title: "Explore Machine Learning using Python", place: "Infosys Springboard", meta: "", link: "" },
     { title: "Introduction to Generative AI", place: "Google Cloud via Coursera & Simplilearn", meta: "", link: "" }
   ],
+  hackathons: [
+    {
+      title: "Adobe University Hackathon",
+      details: [["Organizer", "Adobe"], ["Platform", "Unstop"], ["Date", "9 August 2026"], ["Recognition", "Certificate of Participation"]],
+      img: "assets/hackathons/adobe-university-hackathon.jpg"
+    },
+    {
+      title: "GDG on Campus Solution Challenge",
+      details: [["Presented by", "Google Developer Groups on Campus"], ["Powered by", "Hack2skill"], ["Recognition", "Certificate of Participation"], ["Certificate ID", "2025h2s01GSC-PI4049"]],
+      img: "assets/hackathons/gdg-solution-challenge.jpg"
+    },
+    {
+      title: "Smart India Hackathon – Internal",
+      details: [["Organizer", "Ahmedabad Institute of Technology"], ["Date", "14 September 2024"], ["Location", "Ahmedabad, Gujarat, India"], ["Recognition", "Certificate of Participation"]],
+      img: "assets/hackathons/sih-internal.jpg"
+    }
+  ],
+
 
   /* ---- VOLUNTEER EXPERIENCE (shown on volunteer.html) ----
      img is optional. Copy a { ... }, block to add more. */
