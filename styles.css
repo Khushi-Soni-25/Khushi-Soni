@@ -347,3 +347,101 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
     grid-template-columns: 1fr;
   }
 }
+
+
+/* ---------- VOLUNTEER CERTIFICATE GALLERY ---------- */
+
+.vol-cert-section {
+  padding: 70px 0 55px;
+  border-top: 1px solid var(--line);
+  margin-top: 30px;
+}
+
+.vol-cert-section h2 {
+  margin-bottom: 12px;
+}
+
+.vol-cert-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 26px;
+  margin-top: 36px;
+}
+
+.vol-cert-card {
+  min-width: 0;
+}
+
+.vol-cert-image {
+  display: block;
+  aspect-ratio: 1.4 / 1;
+  overflow: hidden;
+  border: 1.5px solid var(--ink);
+  border-radius: 12px;
+  background: var(--surface);
+  box-shadow: 5px 5px 0 var(--shadow);
+  transition: transform .25s, box-shadow .25s;
+}
+
+.vol-cert-image:hover {
+  transform: translate(-3px, -3px);
+  box-shadow: 8px 8px 0 var(--shadow);
+}
+
+.vol-cert-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.vol-cert-info {
+  padding-top: 16px;
+}
+
+.vol-cert-info h3 {
+  font-family: "Instrument Serif", serif;
+  font-size: 25px;
+  font-weight: 400;
+  margin-bottom: 6px;
+}
+
+.vol-cert-info p {
+  color: var(--muted);
+  font-size: 14px;
+  margin-bottom: 7px;
+}
+
+.vol-cert-info span {
+  font-family: "JetBrains Mono", monospace;
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.vol-cert-empty {
+  grid-column: 1 / -1;
+  padding: 45px 20px;
+  border: 1px dashed var(--muted);
+  border-radius: 12px;
+  text-align: center;
+  color: var(--muted);
+}
+
+.vol-cert-empty span {
+  font-size: 13px;
+}
+
+.vol-back {
+  padding-bottom: 64px;
+}
+
+@media (max-width: 760px) {
+  .vol-cert-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 480px) {
+  .vol-cert-grid {
+    grid-template-columns: 1fr;
+  }
+}

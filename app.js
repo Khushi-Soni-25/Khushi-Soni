@@ -189,16 +189,77 @@
   show();
 }
 
+
 /* ---------- volunteer page ---------- */
+
 function volunteer() {
   document.title = "Volunteer experience — " + S.name;
-  var h = '<div class="wrap"><div class="vol-head"><div class="eyebrow">Giving back</div><h1>Volunteer experience</h1><p>Community service, leadership and training outside the classroom.</p></div><div class="vol">' +
-    S.volunteer.map(function (v) {
-      return '<article class="v rv"><div class="meta">' + esc(v.when) + " · " + esc(v.where) + "</div><h3>" + esc(v.role) + " — " + esc(v.org) + "</h3><ul>" +
-        v.bullets.map(function (b) { return "<li>" + esc(b) + "</li>"; }).join("") + "</ul>" + (v.img ? '<div class="fig">' + imgTag(v.img, v.org) + "</div>" : "") + "</article>";
-    }).join("") + '</div><p style="padding-bottom:64px"><a class="more-link" href="index.html">← Back to portfolio</a></p></div>';
+
+  var certificates = S.volunteerCertificates || [];
+
+  var h =
+    '<div class="wrap">' +
+      '<div class="vol-head">' +
+        '<div class="eyebrow">Giving back</div>' +
+        '<h1>Volunteer experience</h1>' +
+        '<p>Community service, leadership and training outside the classroom.</p>' +
+      '</div>' +
+
+      '<div class="vol">' +
+
+        S.volunteer.map(function (v) {
+          return '<article class="v rv">' +
+            '<div class="meta">' + esc(v.when) + ' · ' + esc(v.where) + '</div>' +
+            '<h3>' + esc(v.role) + ' — ' + esc(v.org) + '</h3>' +
+            '<ul>' +
+              v.bullets.map(function (b) {
+                return '<li>' + esc(b) + '</li>';
+              }).join('') +
+            '</ul>' +
+            (v.img
+              ? '<div class="fig">' + imgTag(v.img, v.org) + '</div>'
+              : '') +
+          '</article>';
+        }).join('') +
+
+      '</div>' +
+
+      /* Certificate Gallery */
+
+      '<section class="vol-cert-section">' +
+        '<div class="eyebrow">Achievements & Recognition</div>' +
+        '<h2>Certificates &amp; Recognition</h2>' +
+        '<p class="section-lead">A collection of certificates and recognitions from my volunteering journey.</p>' +
+
+        '<div class="vol-cert-grid">' +
+
+          (certificates.length
+            ? certificates.map(function (c) {
+                return '<article class="vol-cert-card rv">' +
+                  '<a class="vol-cert-image" href="' + esc(c.img) + '" target="_blank" rel="noopener">' +
+                    imgTag(c.img, c.title + ' certificate') +
+                  '</a>' +
+                  '<div class="vol-cert-info">' +
+                    '<h3>' + esc(c.title) + '</h3>' +
+                    '<p>' + esc(c.organization || '') + '</p>' +
+                    '<span>' + esc(c.year || '') + '</span>' +
+                  '</div>' +
+                '</article>';
+              }).join('')
+            : '<div class="vol-cert-empty">' +
+                '<p>Your volunteering certificates will be showcased here.</p>' +
+                '<span>Add certificate details and image paths in data.js.</span>' +
+              '</div>') +
+
+        '</div>' +
+      '</section>' +
+
+      '<p class="vol-back"><a class="more-link" href="index.html">← Back to portfolio</a></p>' +
+    '</div>';
+
   $("#app").innerHTML = h;
 }
+
 
 
 /* ---------- hackathon details ---------- */

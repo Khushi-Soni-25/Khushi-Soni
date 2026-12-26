@@ -447,10 +447,6 @@ window.SITE = {
     { title: "Introduction to Generative AI", place: "Google Cloud via Coursera & Simplilearn", meta: "", link: "" }
   ],
 
-
-
-
-
   /* ---- VOLUNTEER EXPERIENCE (shown on volunteer.html) ----
      img is optional. Copy a { ... }, block to add more. */
   volunteer: [
@@ -474,5 +470,135 @@ window.SITE = {
       bullets: ["Earned the NCC 'C' Certificate with an A Grade through Army Wing training, demonstrating leadership, discipline and teamwork."],
       img: ""
     }
-  ]
+  ],
+
+  
+volunteerCertificates: [
+  {
+    title: "1000 Jal Champions",
+    organization: "",
+    year: "",
+    img: "assets/volunteer/1000-jal-champions.jpg"
+  },
+  {
+    title: "Why Water quality matters",
+    organization: "",
+    year: "",
+    img: "assets/volunteer/image2.png"
+  },
+  {
+    title: "How to Prevent E-Waste",
+    organization: "",
+    year: "",
+    img: "assets/volunteer/image1.png"
+  },
+  {
+    title: "Rangoli Making Competition",
+    organization: "",
+    year: "",
+    img: "assets/volunteer/certificate.jpg"
+  },
+  {
+    title: "Digital Productivity",
+    organization: "",
+    year: "",
+    img: "assets/volunteer/image.png"
+  },
+  {
+    title: "Civil Defence Certificate",
+    organization: "Civil Defence",
+    year: "",
+    img: "assets/volunteer/civil-defence-certificate.jpg"
+  },
+  {
+    title: "Elocution Competition",
+    organization: "",
+    year: "",
+    img: "assets/volunteer/elocution-competition.jpg"
+  },
+  {
+    title: "G3Q Quiz",
+    organization: "",
+    year: "",
+    img: "assets/volunteer/g3q-quiz.jpg"
+  },
+  {
+    title: "GEG Volunteer",
+    organization: "GEG Global Foundation",
+    year: "",
+    img: "assets/volunteer/geg-volunteer.jpg"
+  },
+  {
+    title: "My Bharat Certificate",
+    organization: "My Bharat",
+    year: "",
+    img: "assets/volunteer/my-bharat-certificate.png"
+  },
+  {
+    title: "NCC B Certificate",
+    organization: "National Cadet Corps",
+    year: "",
+    img: "assets/volunteer/ncc-b-certificate.jpg"
+  },
+  {
+    title: "NCC C Certificate",
+    organization: "National Cadet Corps",
+    year: "",
+    img: "assets/volunteer/ncc-c-certificate.jpg"
+  },
+  {
+    title: "NCC CATC Camp Certificate",
+    organization: "National Cadet Corps",
+    year: "",
+    img: "assets/volunteer/ncc-catc-camp-certificate-khushi.jpg"
+  },
+  {
+    title: "Puneet Sankalp Pledge",
+    organization: "",
+    year: "",
+    img: "assets/volunteer/puneet-sankalp-pledge.jpeg"
+  },
+  {
+    title: "Rashtra Bhasha Hindi Certificate",
+    organization: "",
+    year: "",
+    img: "assets/volunteer/rashtra-bhasha-hindi-certificate.jpg"
+  },
+  {
+    title: "Sanskrit Bhasha Certificate",
+    organization: "",
+    year: "",
+    img: "assets/volunteer/sanskrit-bhasha-certificate.jpg"
+  },
+  {
+    title: "Stepathon Cancer Awareness",
+    organization: "",
+    year: "",
+    img: "assets/volunteer/stepathon-cancer-awareness.jpg"
+  },
+  {
+    title: "Surya Namaskar Challenge",
+    organization: "",
+    year: "",
+    img: "assets/volunteer/surya-namaskar-challenge.jpg"
+  },
+  {
+    title: "Swachch Bharat Mission Urban",
+    organization: "Government of Gujarat",
+    year: "2024",
+    img: "assets/volunteer/Swachchata_grahi.jpg"
+  },
+  {
+    title: "UNICEF Most Valuable U-Reporter",
+    organization: "UNICEF U-Report",
+    year: "",
+    img: "assets/volunteer/unicef.jpg"
+  },
+  {
+    title: "Science Exhibition Certificate",
+    organization: "Gujarat University",
+    year: "",
+    img: "assets/volunteer/science-exhibition-certificate.jpg"
+  }
+],
 };
